@@ -1,4 +1,4 @@
-# Expense Tracker (MVP)
+# Expense Tracker
 
 Expense Tracker app is used for tracking all the day-to-day expenses of an individual manually, search/filter and also sort the stored budget category wise.
 
@@ -6,8 +6,7 @@ Expense Tracker app is used for tracking all the day-to-day expenses of an indiv
 
 All 5 screens are built, wired into `nav_graph.xml`, and have been manually
 tested end-to-end (verified via screenshots during development, including
-several real bugs found and fixed along the way — see "Known-fixed issues"
-below):0
+several real bugs found and fixed along the way.
 
 - **Onboarding** (`ui/onboarding/`) — first-launch SMS/notification permission
   rationale screen. Skipped automatically on later launches once permission
