@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!--
+        Explicitly exclude the local database from auto-backup. It contains raw
+        SMS bodies (bank account fragments, merchant names) - not something we
+        want silently included in a cloud backup by default. Users who want
+        cross-device continuity should be offered an explicit export feature
+        instead (see README "Next steps").
+    -->
+    <exclude domain="database" path="expense_tracker.db" />
+    <exclude domain="database" path="expense_tracker.db-wal" />
+    <exclude domain="database" path="expense_tracker.db-shm" />
+</full-backup-content>

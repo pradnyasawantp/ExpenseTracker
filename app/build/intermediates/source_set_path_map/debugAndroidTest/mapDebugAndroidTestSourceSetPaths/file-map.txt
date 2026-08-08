@@ -1,0 +1,4 @@
+com.techmania.expensetracker.test.app-androidTest-0 C:\Users\pradn\AndroidStudioProjects\ExpenseTracker\app\build\generated\res\resValues\androidTest\debug
+com.techmania.expensetracker.test.app-mergeDebugAndroidTestResources-1 C:\Users\pradn\AndroidStudioProjects\ExpenseTracker\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.techmania.expensetracker.test.app-mergeDebugAndroidTestResources-2 C:\Users\pradn\AndroidStudioProjects\ExpenseTracker\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.techmania.expensetracker.test.app-debugAndroidTest-3 C:\Users\pradn\AndroidStudioProjects\ExpenseTracker\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

@@ -1,0 +1,1 @@
+[{"navFile":"src\\main\\res\\navigation\\nav_graph.xml","javaFiles":["com.techmania.expensetracker.ui.onboarding.OnboardingFragmentDirections","com.techmania.expensetracker.ui.dashboard.DashboardFragmentDirections","com.techmania.expensetracker.ui.transactions.TransactionsFragmentDirections","com.techmania.expensetracker.ui.addtransaction.AddTransactionFragmentArgs"]}]

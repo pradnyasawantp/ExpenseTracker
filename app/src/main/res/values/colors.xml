@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="primary">#00695C</color>          <!-- teal, money/growth association -->
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#B2DFDB</color>
+    <color name="on_primary_container">#00201C</color>
+
+    <color name="secondary">#4A6360</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#CCE8E3</color>
+    <color name="on_secondary_container">#051F1C</color>
+
+    <!-- Semantic: debit/credit -->
+    <color name="expense_red">#BA1A1A</color>
+    <color name="income_green">#2E7D32</color>
+    <color name="utilities_amber">#F9A825</color> <!-- 80%-of-budget warning state -->
+
+    <!-- Surfaces -->
+    <color name="background">#FAFDFB</color>
+    <color name="on_background">#191C1B</color>
+    <color name="surface">#FAFDFB</color>
+    <color name="on_surface">#191C1B</color>
+    <color name="surface_variant">#DAE5E1</color>
+    <color name="on_surface_variant">#3F4946</color>
+
+    <color name="error">#BA1A1A</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <color name="outline">#6F7976</color>
+</resources>

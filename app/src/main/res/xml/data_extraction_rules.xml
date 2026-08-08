@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="database" path="expense_tracker.db" />
+        <exclude domain="database" path="expense_tracker.db-wal" />
+        <exclude domain="database" path="expense_tracker.db-shm" />
+    </cloud-backup>
+    <device-transfer>
+        <!--
+            Device-transfer (same-user, e.g. old phone -> new phone via cable/Wi-Fi)
+            is lower-risk than cloud backup, so the local DB is allowed through here
+            to preserve transaction history when someone upgrades phones.
+        -->
+    </device-transfer>
+</data-extraction-rules>

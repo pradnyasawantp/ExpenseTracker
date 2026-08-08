@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="@dimen/notification_padding"
+    android:background="@color/surface">
+
+    <ImageView
+        android:id="@+id/notification_icon"
+        android:layout_width="@dimen/notification_icon_size"
+        android:layout_height="@dimen/notification_icon_size"
+        android:src="@drawable/ic_stat_notification"
+        android:contentDescription="@null" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="@dimen/spacing_md"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/notification_title"
+            style="@style/NotificationTitleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Food budget alert" />
+
+        <TextView
+            android:id="@+id/notification_body"
+            style="@style/NotificationBodyText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            tools:text="You've used 82% of your ₹5,000 Food budget this month" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="background">#191C1B</color>
+    <color name="error">#FFB4AB</color>
+    <color name="expense_red">#FFB4AB</color>
+    <color name="income_green">#8FD98A</color>
+    <color name="on_background">#E1E3E1</color>
+    <color name="on_error">#690005</color>
+    <color name="on_primary">#00332F</color>
+    <color name="on_primary_container">#6FF7EA</color>
+    <color name="on_secondary">#1B3532</color>
+    <color name="on_secondary_container">#CCE8E3</color>
+    <color name="on_surface">#E1E3E1</color>
+    <color name="on_surface_variant">#BEC9C5</color>
+    <color name="outline">#899390</color>
+    <color name="primary">#4FDACE</color>
+    <color name="primary_container">#004D45</color>
+    <color name="secondary">#B0CCC7</color>
+    <color name="secondary_container">#324B48</color>
+    <color name="surface">#191C1B</color>
+    <color name="surface_variant">#3F4946</color>
+    <color name="utilities_amber">#FFD54F</color>
+    <style name="Theme.ExpenseTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryVariant">@color/primary_container</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+    </style>
+</resources>

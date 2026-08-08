@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing scale (also mirrored as Dp constants in ui/theme for Compose use) -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <!-- Notification layout (res/layout/notification_budget_alert.xml) -->
+    <dimen name="notification_icon_size">40dp</dimen>
+    <dimen name="notification_padding">12dp</dimen>
+    <dimen name="notification_text_size_title">14sp</dimen>
+    <dimen name="notification_text_size_body">13sp</dimen>
+
+    <!-- Category icon size used consistently wherever category glyphs appear -->
+    <dimen name="category_icon_size">24dp</dimen>
+
+    <!-- FAB / touch targets -->
+    <dimen name="min_touch_target">48dp</dimen>
+</resources>

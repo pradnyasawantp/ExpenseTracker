@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Transaction type labels shown in the manual-entry toggle -->
+    <string-array name="transaction_types">
+        <item>@string/type_debit</item>
+        <item>@string/type_credit</item>
+    </string-array>
+
+    <!--
+        Hex colors mapped 1:1 by index to values/strings.xml#default_categories.
+        Used for category chip backgrounds and pie/bar chart segments so the same
+        category always renders in the same color across the dashboard.
+    -->
+    <array name="category_colors">
+        <item>#FF7043</item> <!-- Food -->
+        <item>#42A5F5</item> <!-- Transport -->
+        <item>#AB47BC</item> <!-- Shopping -->
+        <item>#EC407A</item> <!-- Entertainment -->
+        <item>#26A69A</item> <!-- Travel -->
+        <item>#FFCA28</item> <!-- Utilities -->
+        <item>#8D6E63</item> <!-- Housing -->
+        <item>#66BB6A</item> <!-- Health -->
+        <item>#9E9E9E</item> <!-- Uncategorized -->
+    </array>
+
+</resources>

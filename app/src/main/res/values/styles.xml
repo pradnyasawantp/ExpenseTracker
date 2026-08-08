@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        These styles back the custom notification layout only
+        (res/layout/notification_budget_alert.xml). Notifications can't use
+        Compose, so they need traditional TextAppearance/View styles.
+        In-app screens get their typography from ui/theme (Compose MaterialTheme).
+    -->
+    <style name="NotificationTitleText">
+        <item name="android:textSize">@dimen/notification_text_size_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_surface</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <style name="NotificationBodyText">
+        <item name="android:textSize">@dimen/notification_text_size_body</item>
+        <item name="android:textColor">@color/on_surface_variant</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+</resources>

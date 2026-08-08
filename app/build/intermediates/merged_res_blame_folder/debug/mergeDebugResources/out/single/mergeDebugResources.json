@@ -1,0 +1,150 @@
+[
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_add.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_category_travel.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_category_travel.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/layout_item_transaction.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_category_utilities.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_category_utilities.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_category_health.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_category_health.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_search.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_category_transport.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_category_transport.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_category_housing.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_category_housing.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/xml_backup_rules.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_stat_notification.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_stat_notification.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/layout_item_category_total.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/layout/item_category_total.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/layout_activity_main.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_arrow_downward.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_arrow_downward.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/layout_fragment_dashboard.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_dot_indicator.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/dot_indicator.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/layout_item_budget.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/layout/item_budget.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_category_entertainment.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_category_entertainment.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/navigation_nav_graph.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_category_uncategorized.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_category_uncategorized.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_arrow_upward.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_arrow_upward.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/layout_fragment_add_transaction.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/layout/fragment_add_transaction.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/layout_fragment_onboarding.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/layout/fragment_onboarding.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_nav_transactions.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_nav_transactions.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/layout_fragment_transactions.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/layout/fragment_transactions.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/xml_data_extraction_rules.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/layout_notification_budget_alert.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/layout/notification_budget_alert.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_category_shopping.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_category_shopping.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_delete.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_nav_budget.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_nav_budget.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_nav_dashboard.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_nav_dashboard.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/layout_fragment_budget.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/layout/fragment_budget.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_category_food.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_category_food.xml"
+    },
+    {
+        "merged": "com.techmania.expensetracker.app-debug-59:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.techmania.expensetracker.app-main-61:/drawable/ic_launcher_background.xml"
+    }
+]
